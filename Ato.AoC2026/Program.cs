@@ -89,9 +89,25 @@ static async Task SolveProblem(IProblem targetProblem)
         input = await reader.ReadToEndAsync();
     }
 
-    var soultion1 = targetProblem.Solve1(input);
+    var soultion1 = string.Empty;
+    try
+    {
+        soultion1 = targetProblem.Solve1(input);
+    }
+    catch (Exception ex)
+    {
+        soultion1 = ex.Message;
+    }
     Console.WriteLine(soultion1);
 
-    var soultion2 = targetProblem.Solve2(input);
+    var soultion2 = string.Empty;
+    try
+    {
+        soultion2 = targetProblem.Solve2(input);
+    }
+    catch (Exception ex)
+    {
+        soultion2 = ex.Message;
+    }
     Console.WriteLine(soultion2);
 }

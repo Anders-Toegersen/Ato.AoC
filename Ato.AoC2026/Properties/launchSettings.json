@@ -5,7 +5,7 @@
     },
     "Ato.AoC2026.Day": {
       "commandName": "Project",
-      "commandLineArgs": "day01"
+      "commandLineArgs": "day02"
     }
   }
 }
