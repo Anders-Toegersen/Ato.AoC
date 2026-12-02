@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "Ato.AoC2026": {
+      "commandName": "Project"
+    },
+    "Ato.AoC2026.Day": {
+      "commandName": "Project",
+      "commandLineArgs": "day01"
+    }
+  }
+}

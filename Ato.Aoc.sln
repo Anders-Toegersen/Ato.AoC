@@ -12,6 +12,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ato.AoC2025", "Ato.AoC2025\Ato.AoC2025.csproj", "{DCAAD436-7B94-4B15-B0FC-E0F16CF6A2EC}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ato.AoC2026", "Ato.AoC2026\Ato.AoC2026.csproj", "{BE4EDA42-9BD0-4F8D-85A1-1E49A550A852}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -26,6 +28,10 @@ Global
 		{DCAAD436-7B94-4B15-B0FC-E0F16CF6A2EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DCAAD436-7B94-4B15-B0FC-E0F16CF6A2EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DCAAD436-7B94-4B15-B0FC-E0F16CF6A2EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE4EDA42-9BD0-4F8D-85A1-1E49A550A852}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE4EDA42-9BD0-4F8D-85A1-1E49A550A852}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE4EDA42-9BD0-4F8D-85A1-1E49A550A852}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE4EDA42-9BD0-4F8D-85A1-1E49A550A852}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

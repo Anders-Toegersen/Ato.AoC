@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Ato.AoC2024/Ato.AoC2024.csproj" />
+  <Project Path="Ato.AoC2025/Ato.AoC2025.csproj" />
+  <Project Path="Ato.AoC2026/Ato.AoC2026.csproj" />
+</Solution>
